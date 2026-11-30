@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Zhixuan (John) Zhou 👋</h1>
 
 <p align="center">
-  <b>Open-source AI systems and research software</b><br/>
-  Grounded Agents · Human-in-the-Loop APIs · Automation · Computer Vision · Scientific Modeling
+  <b>AI agents you can inspect, interfaces you can try</b><br/>
+  Personal AI · Embodied Interaction · Research Software
 </p>
 
 <p align="center">
@@ -28,85 +28,50 @@
 
 ---
 
-## Explore
+## About Me
 
-| Destination | Description |
-|---|---|
-| [**jz-ai-chat.com**](https://jz-ai-chat.com) | Live portfolio, project showcase, and interactive agent |
-| [**Cogstruct AI**](https://github.com/Cogstruct-ai) | Building user-controlled, evidence-grounded AI Twins with persistent memory and human control |
-| [**CyberMemoir**](https://github.com/CyberMemoir) | A Cogstruct AI open-source initiative for evidence-first internet culture memory |
-| [**REFR/ACT**](https://github.com/REFR-ACT) | A student-led hackathon at PRISMS; [English playbook](https://github.com/REFR-ACT/Hackathon-Playbook) · [中文手册](https://github.com/REFR-ACT/Hackathon-Playbook/blob/main/README.zh.md) |
-| [**All repositories**](https://github.com/jzjzzzzzzz?tab=repositories) | Complete public project catalog |
+I'm a student at **Princeton International School of Mathematics and Science (PRISMS)** and the founder and chairman of **Shigou Intelligent Technology (Shanghai) Co., Ltd.**, also known as [**Cogstruct AI (识构智能)**](https://github.com/Cogstruct-ai).
+
+I build personal AI, wearable interfaces, and research tools. I like working on the step between a guess and something you can rely on: checking a source before an agent answers, confirming a gesture before it becomes a command, or validating a CAD model before exporting it.
+
+[Portfolio & interactive agent](https://jz-ai-chat.com) · [Cogstruct AI website](https://cogstruct.cn/) · [All repositories](https://github.com/jzjzzzzzzz?tab=repositories)
 
 ---
 
-## About Me
+## What I'm Working On
 
-I am the **Founder and Chairman of Shigou Intelligent Technology (Shanghai) Co., Ltd.**, building at [**@Cogstruct-ai**](https://github.com/Cogstruct-ai). I am also a student at **Princeton International School of Mathematics and Science**.<br/>
-I build open-source systems that turn ambiguous real-world problems into transparent, testable software: typed schemas, retrieval pipelines, human-in-the-loop workflows, validators, simulations, and automation with safe defaults.
+**[Agent-Me](https://github.com/jzjzzzzzzz/agent-me)** is my open-source reference implementation for a personal AI agent. It answers from reviewable knowledge and cites the specific material it used. Its optional private workspace lets the owner review proposed memories and explicitly approve a limited set of local actions. The public repo runs with fictional examples, separate from the owner's actual data.
 
-My main interests are:
+**ComBodied AI** explores how wearable motion becomes input. I use six-axis motion data to recognize gestures, then check whether the prediction is reliable enough to send a command. The motion toolkit, ring-to-phone prototype, and physics-driven avatar are separate experiments in modeling, interaction, and simulation.
 
-- **Grounded AI agents** that answer from inspectable, versioned knowledge
-- **Human-in-the-loop systems** with atomic ownership, audit trails, and protocol-safe outputs
-- **Safe automation** with OCR checks, dry runs, status indicators, and audit logs
-- **Computer vision** for screen recognition and decision support
-- **Research software** for biology, environmental data, simulation, and modeling
-- **Music technology** for sheet-music conversion, transposition, and workflow automation
-- **Game / CLI tools** that turn algorithms into interactive systems
+**[CyberMemoir (赛博回忆录)](https://github.com/CyberMemoir)** is a Cogstruct AI initiative documenting Chinese internet culture. For each meme or trend, we're interested in where it appeared, how it changed, and what the available evidence leaves unresolved. The [meme radar skill](https://github.com/CyberMemoir/internet-meme-radar-skill) puts that approach into a Codex research workflow.
 
 ---
 
 ## Selected Projects
 
-This profile highlights a small set of active, public repositories. The complete catalog remains available on the [Repositories](https://github.com/jzjzzzzzzz?tab=repositories) tab.
-
-| Project | Focus | Stack |
+| Area | Project | What it does |
 |---|---|---|
-| [**Agent-Me**](https://github.com/jzjzzzzzzz/agent-me) | Production personal AI agent with typed orchestration, hybrid RAG, citations, and a knowledge graph. | <code>Python</code> <code>FastAPI</code> <code>React</code> |
-| [**Human API**](https://github.com/jzjzzzzzzz/human-api) | OpenAI-compatible human-response queue with transactional coordination. | <code>PostgreSQL</code> <code>FastAPI</code> <code>React</code> |
-| [**IntentForge**](https://github.com/jzjzzzzzzz/IntentForge) | Deterministic CAD generation with explicit intent schemas and validation. | `Python` `CadQuery` `MCP` |
-| [**dot-studio**](https://github.com/jzjzzzzzzz/dot-studio) | Local-first console for composing and delivering content to connected displays. | `TypeScript` `Next.js` `Canvas` |
-| [**pcr532-development-platform**](https://github.com/jzjzzzzzzz/pcr532-development-platform) | Browser-based NFC diagnostics, reading, and controlled card-writing workflows. | `TypeScript` `Web Serial` `NFC` |
-| [**wechat-assistant**](https://github.com/jzjzzzzzzz/wechat-assistant) | Guarded macOS automation with OCR verification, dry runs, and audit logs. | `Python` `OCR` `Tkinter` |
-| [**quehun**](https://github.com/jzjzzzzzzz/quehun) | Screen recognition and decision support for Mahjong hand analysis. | `Python` `OpenCV` `Computer Vision` |
-| [**PlanetPulse**](https://github.com/jzjzzzzzzz/PlanetPulse) | Interactive environmental monitoring with live NASA data and explainable ranking. | `TypeScript` `Next.js` `Three.js` |
-| [**algae-research-toolkit**](https://github.com/jzjzzzzzzz/algae-research-toolkit) | Consolidated algae simulation, PPO experiments, exposure logging, and analysis. | `Python` `Gymnasium` `Research` |
-| [**music-score-toolkit**](https://github.com/jzjzzzzzzz/music-score-toolkit) | Testable MuseScore transposition and explicit score-conversion workflows. | `Python` `MSCZ` `MusicXML` |
-| [**PDFtoMSCZ**](https://github.com/jzjzzzzzzz/PDFtoMSCZ) | PDF-to-editable-score workflow using Audiveris OMR and MuseScore 4. | `Python` `OMR` `MuseScore` |
-| [**internet-meme-radar-skill**](https://github.com/CyberMemoir/internet-meme-radar-skill) | Evidence-based research workflow for fast-moving internet culture. | `Python` `Research` `Codex` |
+| Personal AI | [**Agent-Me**](https://github.com/jzjzzzzzzz/agent-me) | Builds a personal agent from reviewable memory, cited answers, and owner-approved actions. |
+| Human-in-the-loop AI | [**Human API**](https://github.com/jzjzzzzzzz/human-api) | Lets OpenAI-compatible clients request text answers written by authorized people through a shared queue. |
+| Wearable motion | [**ComBodied Motion Lab**](https://github.com/jzjzzzzzzz/combodied-motion-lab) | Trains and tests gesture models on six-axis IMU data and decides when a prediction should trigger a command. |
+| Wearable interaction | [**OpenZilo-PhoneControl**](https://github.com/jzjzzzzzzz/OpenZilo-PhoneControl) | Runs gesture recognition for an OpenZilo ring on a Mac and uses the result to control a connected iPhone. |
+| Physics simulation | [**Physics Upper-Body Avatar**](https://github.com/jzjzzzzzzz/PhysicsUpperBodyAvatar) | Prototypes upper-body gestures in Unity and PhysX using simulated joints instead of fixed animations. |
+| CAD | [**IntentForge**](https://github.com/jzjzzzzzzz/IntentForge) | Turns structured design intent into editable CadQuery models and checks that they meet the specified constraints. |
+| Environmental data | [**PlanetPulse**](https://github.com/jzjzzzzzzz/PlanetPulse) | Visualizes NASA data on a 3D globe and explains why environmental hotspots rank where they do. |
+| Scientific modeling | [**Algae Research Toolkit**](https://github.com/jzjzzzzzzz/algae-research-toolkit) | Collects reproducible algae-growth simulations, exposure logs, and turbidity analysis tools. |
+| Music technology | [**PDFtoMSCZ**](https://github.com/jzjzzzzzzz/PDFtoMSCZ) · [**Music Score Toolkit**](https://github.com/jzjzzzzzzz/music-score-toolkit) | Converts scanned scores into editable MuseScore files and supports separate transposition and format-conversion workflows. |
+| Connected displays | [**dot-studio**](https://github.com/jzjzzzzzzz/dot-studio) | Composes and sends text, images, and Canvas layouts to Quote/0 displays from a local console. |
 
 ---
 
-## REFR/ACT — Building with People in Mind
+## REFR/ACT — Into a Different Medium
 
-I’m helping organize [**REFR/ACT**](https://github.com/REFR-ACT), a student-led hackathon at PRISMS. We want to start one question before “What can we build?”: **Whose problem is this, and would what we make actually help?**
+I help organize [**REFR/ACT**](https://github.com/REFR-ACT), a student-led hackathon that brings people from different schools and disciplines together. The name comes from refraction: an idea can change direction when someone else tries it. We want teams to have time to see what that feedback changes before they bring their work to the expo.
 
-The name comes from refraction: an idea should be allowed to change direction when it meets other people’s needs, feedback, and real-world constraints. For me, it is also a way to bring STEM learning into making something another person can actually try.
+**REFR/ACT 2027** is planned as an in-person event in the **Princeton area, New Jersey, in spring 2027**. The official site will announce the exact dates, venue, and participant applications. The PRISMS House Event is a separate school competition.
 
-We are preparing our first event: a **PRISMS House Game individual qualifier** to select or form two school representative teams and test the format, followed by a main hackathon proposed for **April 17, 2027**, subject to school approval.
-
-Our text-only, bilingual [**Hackathon Playbook**](https://github.com/REFR-ACT/Hackathon-Playbook) brings together the purpose, symbol story, participant experience, organizing SOP, and future plans—from project follow-ups to handing the organization on to younger students.
-
-[Organization](https://github.com/REFR-ACT) · [English playbook](https://github.com/REFR-ACT/Hackathon-Playbook) · [中文手册](https://github.com/REFR-ACT/Hackathon-Playbook/blob/main/README.zh.md)
-
----
-
-## Current Focus
-
-```text
-Natural language prompt
-        ↓
-Structured intent schema
-        ↓
-Validation rules
-        ↓
-Generated artifact
-        ↓
-Tests, benchmarks, and real use
-```
-
-I am especially interested in **domain-specific and human-in-the-loop agents**: systems that ground answers in visible evidence, reject invalid inputs, request missing constraints, produce structured outputs, coordinate people safely, and verify results.
+[Event website](https://refracthack.org/) · [English playbook](https://github.com/REFR-ACT/Hackathon-Playbook) · [中文手册](https://github.com/REFR-ACT/Hackathon-Playbook/blob/main/README.zh.md)
 
 ---
 
@@ -116,17 +81,9 @@ I am especially interested in **domain-specific and human-in-the-loop agents**: 
   <img src="https://raw.githubusercontent.com/jzjzzzzzzz/jzjzzzzzzz/main/assets/skills.svg" alt="Python, Java, C++, JavaScript, HTML, CSS, FastAPI, Flask, OpenCV, GitHub, Git, VS Code, and macOS" width="100%" />
 </p>
 
-**Languages**  
-Python · Java · C++ · JavaScript · HTML/CSS
-
-**AI / Automation**  
-OCR · Selenium · FastAPI · Tkinter · OpenCV · agent tooling · workflow design
-
-**Research / Modeling**  
-Simulation · reinforcement learning · data visualization · scientific measurement · validation rules
-
-**Engineering Habits**  
-Clear schemas · safe defaults · reproducible examples · readable docs · testing and benchmarks
+- **Web & systems:** Python, TypeScript, FastAPI, React, PostgreSQL
+- **Prototyping:** NumPy, PyTorch, OpenCV, Unity/PhysX, CadQuery
+- **How I check the work:** tests with reproducible inputs, explicit failure cases, and a demo someone else can run.
 
 ---
 
@@ -154,17 +111,6 @@ Clear schemas · safe defaults · reproducible examples · readable docs · test
     />
   </picture>
 </p>
-
----
-
-## How I Build
-
-> Start from a real problem.  
-> Turn it into a structured model.  
-> Build the smallest useful system.  
-> Measure where it fails.  
-> Add validation, safety, and feedback loops.  
-> Repeat until the tool becomes actually useful.
 
 ---
 
