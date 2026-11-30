@@ -40,28 +40,28 @@ I build personal AI, wearable interfaces, and research tools. I like working on 
 
 ## What I'm Working On
 
-**[Agent-Me](https://github.com/jzjzzzzzzz/agent-me)** is my open-source reference implementation for a personal AI agent. It answers from reviewable knowledge and cites the specific material it used. Its optional private workspace lets the owner review proposed memories and explicitly approve a limited set of local actions. The public repo runs with fictional examples, separate from the owner's actual data.
-
-**ComBodied AI** explores how wearable motion becomes input. I use six-axis motion data to recognize gestures, then check whether the prediction is reliable enough to send a command. The motion toolkit, ring-to-phone prototype, and physics-driven avatar are separate experiments in modeling, interaction, and simulation.
-
-**[CyberMemoir (赛博回忆录)](https://github.com/CyberMemoir)** is a Cogstruct AI initiative documenting Chinese internet culture. For each meme or trend, we're interested in where it appeared, how it changed, and what the available evidence leaves unresolved. The [meme radar skill](https://github.com/CyberMemoir/internet-meme-radar-skill) puts that approach into a Codex research workflow.
+- **[Agent-Me](https://github.com/jzjzzzzzzz/agent-me)** — an open-source personal AI agent with reviewable memory and cited answers.
+- **ComBodied AI** — turning wearable motion into gesture controls.
+- **[CyberMemoir (赛博回忆录)](https://github.com/CyberMemoir)** — tracing Chinese internet culture through sources and timelines.
 
 ---
 
-## Selected Projects
+## Project Highlights
 
-| Area | Project | What it does |
-|---|---|---|
-| Personal AI | [**Agent-Me**](https://github.com/jzjzzzzzzz/agent-me) | Builds a personal agent from reviewable memory, cited answers, and owner-approved actions. |
-| Human-in-the-loop AI | [**Human API**](https://github.com/jzjzzzzzzz/human-api) | Lets OpenAI-compatible clients request text answers written by authorized people through a shared queue. |
-| Wearable motion | [**ComBodied Motion Lab**](https://github.com/jzjzzzzzzz/combodied-motion-lab) | Trains and tests gesture models on six-axis IMU data and decides when a prediction should trigger a command. |
-| Wearable interaction | [**OpenZilo-PhoneControl**](https://github.com/jzjzzzzzzz/OpenZilo-PhoneControl) | Runs gesture recognition for an OpenZilo ring on a Mac and uses the result to control a connected iPhone. |
-| Physics simulation | [**Physics Upper-Body Avatar**](https://github.com/jzjzzzzzzz/PhysicsUpperBodyAvatar) | Prototypes upper-body gestures in Unity and PhysX using simulated joints instead of fixed animations. |
-| CAD | [**IntentForge**](https://github.com/jzjzzzzzzz/IntentForge) | Turns structured design intent into editable CadQuery models and checks that they meet the specified constraints. |
-| Environmental data | [**PlanetPulse**](https://github.com/jzjzzzzzzz/PlanetPulse) | Visualizes NASA data on a 3D globe and explains why environmental hotspots rank where they do. |
-| Scientific modeling | [**Algae Research Toolkit**](https://github.com/jzjzzzzzzz/algae-research-toolkit) | Collects reproducible algae-growth simulations, exposure logs, and turbidity analysis tools. |
-| Music technology | [**PDFtoMSCZ**](https://github.com/jzjzzzzzzz/PDFtoMSCZ) · [**Music Score Toolkit**](https://github.com/jzjzzzzzzz/music-score-toolkit) | Converts scanned scores into editable MuseScore files and supports separate transposition and format-conversion workflows. |
-| Connected displays | [**dot-studio**](https://github.com/jzjzzzzzzz/dot-studio) | Composes and sends text, images, and Canvas layouts to Quote/0 displays from a local console. |
+**APIs & design tools**
+
+- [**Human API**](https://github.com/jzjzzzzzzz/human-api) — an OpenAI-compatible API that returns answers written by people in a shared queue.
+- [**IntentForge**](https://github.com/jzjzzzzzzz/IntentForge) — generates editable CAD models from structured design requirements and checks them against those requirements.
+
+**Wearables & simulation**
+
+- [**ComBodied Motion Lab**](https://github.com/jzjzzzzzzz/combodied-motion-lab) trains gesture models from wearable motion data; [**OpenZilo-PhoneControl**](https://github.com/jzjzzzzzzz/OpenZilo-PhoneControl) puts them to work in a ring-to-iPhone prototype.
+- [**Physics Upper-Body Avatar**](https://github.com/jzjzzzzzzz/PhysicsUpperBodyAvatar) — simulates gestures like waves and handshakes with physics-driven joints in Unity.
+
+**Research & music**
+
+- [**NJ Nitrate Research Dashboard**](https://github.com/jzjzzzzzzz/nj-nitrate-dashboard) — browsable maps and figures from a New Jersey nitrate analysis.
+- [**PDFtoMSCZ**](https://github.com/jzjzzzzzzz/PDFtoMSCZ) — converts PDF sheet music into editable MuseScore scores.
 
 ---
 
