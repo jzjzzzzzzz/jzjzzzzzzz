@@ -48,20 +48,15 @@ I build personal AI, wearable interfaces, and research tools. I like working on 
 
 ## Project Highlights
 
-**APIs & design tools**
-
-- [**Human API**](https://github.com/jzjzzzzzzz/human-api) — an OpenAI-compatible API that returns answers written by people in a shared queue.
-- [**IntentForge**](https://github.com/jzjzzzzzzz/IntentForge) — generates editable CAD models from structured design requirements and checks them against those requirements.
-
-**Wearables & simulation**
-
-- [**ComBodied Motion Lab**](https://github.com/jzjzzzzzzz/combodied-motion-lab) trains gesture models from wearable motion data; [**OpenZilo-PhoneControl**](https://github.com/jzjzzzzzzz/OpenZilo-PhoneControl) puts them to work in a ring-to-iPhone prototype.
-- [**Physics Upper-Body Avatar**](https://github.com/jzjzzzzzzz/PhysicsUpperBodyAvatar) — simulates gestures like waves and handshakes with physics-driven joints in Unity.
-
-**Research & music**
-
-- [**NJ Nitrate Research Dashboard**](https://github.com/jzjzzzzzzz/nj-nitrate-dashboard) — browsable maps and figures from a New Jersey nitrate analysis.
-- [**PDFtoMSCZ**](https://github.com/jzjzzzzzzz/PDFtoMSCZ) — converts PDF sheet music into editable MuseScore scores.
+| Area | Project | What it does |
+|---|---|---|
+| APIs & design tools | [**Human API**](https://github.com/jzjzzzzzzz/human-api) | An OpenAI-compatible API that returns answers written by people in a shared queue. |
+| APIs & design tools | [**IntentForge**](https://github.com/jzjzzzzzzz/IntentForge) | Generates editable CAD models and checks them against structured design requirements. |
+| Wearables & simulation | [**ComBodied Motion Lab**](https://github.com/jzjzzzzzzz/combodied-motion-lab) | Trains gesture models from wearable motion data. |
+| Wearables & simulation | [**OpenZilo-PhoneControl**](https://github.com/jzjzzzzzzz/OpenZilo-PhoneControl) | Uses those gesture models to control an iPhone with an OpenZilo ring. |
+| Wearables & simulation | [**Physics Upper-Body Avatar**](https://github.com/jzjzzzzzzz/PhysicsUpperBodyAvatar) | Simulates waves and handshakes with physics-driven joints in Unity. |
+| Research & music | [**NJ Nitrate Research Dashboard**](https://github.com/jzjzzzzzzz/nj-nitrate-dashboard) | Provides browsable maps and figures from a New Jersey nitrate analysis. |
+| Research & music | [**PDFtoMSCZ**](https://github.com/jzjzzzzzzz/PDFtoMSCZ) | Converts PDF sheet music into editable MuseScore scores. |
 
 ---
 
